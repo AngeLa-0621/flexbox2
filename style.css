@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color: #d1a0f1;
+}
+
+.uno{
+    background-color: #B320C0;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
+
+.dos{
+    background-color: #D600EA;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
+
+.tres{
+    background-color: #3F2B41;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
+
+.cuatro{
+    background-color: #65356B;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
+
+.cinco{
+    background-color: #3E2B41;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
+
+.seis{
+    background-color: #2E3329;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
+
+.siete{
+    background-color: #415231;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
+
+.ocho{
+    background-color: #5D8535;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
+
+.nueve{
+    background-color: #6EB825;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
+
+.diez{
+    background-color: #75EB00;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: #b0e4db groove 2px;
+    height: 20vh;
+}
